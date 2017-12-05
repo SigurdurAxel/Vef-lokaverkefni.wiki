@@ -2,7 +2,7 @@
 * Sigurður Axel og kennari Daníel Galvez.
 * Verkefnislýsing:
 * Síðan á að vera fyrir Mótórhjóla fyrirtæki sem selja nótuð mótorhjól. Á forsíðuni geturu séð hvaða mótórhjól
-* er til og upplýsingar um þau. Það er hægt að setja þau í kerru og borga svo fyrir þeim.
+er til og upplýsingar um þau. Það er hægt að setja þau í kerru og borga svo fyrir þeim.
 * Tæknileg atriði:
 * Ég er að nota bottle, templates, routing og css.
 * Verkskipting / dagbók:
