@@ -1,5 +1,5 @@
 Höfundar:
-Sigurður Axel og kennari Daníel Galvez
+Sigurður Axel og kennari Daníel Galvez.
 Verkefnislýsing:
 Síðan á að vera fyrir Mótórhjóla fyrirtæki sem selja nótuð mótorhjól. Á forsíðuni geturu séð hvaða mótórhjól
 er til og upplýsingar um þau. Það er hægt að setja þau í kerru og borga svo fyrir þeim.
